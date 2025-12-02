@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> BPM Playlist Generator </title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts for Better Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
+</head>
+<body>
+    <header> 
+        <h1>BPM Playlist Generator</h1>
+        <p> Sync your beats with rhythm.</p>
+        <button id="reauthenticate" class="auth-button" style="display: none;">Reauthenticate</button>
+        <button id="authenticate" class="auth-button">Authenticate with Spotify</button>
+    </header>
+    <main>
+        <section id="input-section"> 
+            <div class="heart-container">
+                <div class = "heart"></div>
+            </div>
+            <div class="input-container">
+                <label for="heart-rate">Enter your heart rate (BPM):</label>
+                <input 
+                    type="number"
+                    id="heart-rate"
+                    placeholder="e.g., 75"
+                    min="30"
+                    max="200"
+                />
+                <button id = "generate-playlist">Generate Playlist</button>
+            </div>
+        </section>
+        <section id = "playlist-section">
+            <h2>Your Rhythm Playlist</h2>
+            <div id = "playlist-container">
+
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Powered by Spotify API | Designed by Obaid Khwaja</p>
+    </footer>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
